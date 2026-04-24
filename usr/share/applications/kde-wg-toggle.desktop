@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=WireGuard Control
+Exec=/etc/wireguard/kde-wg-toggle.sh
+Icon=network-vpn
+Type=Application
+Categories=Network;
